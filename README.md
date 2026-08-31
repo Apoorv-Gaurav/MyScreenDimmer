@@ -112,7 +112,7 @@ No other permissions are requested. The app does not collect, transmit, or store
 
 ## License
 
-*(add your preferred license here — MIT is a common simple choice for personal projects; add a `LICENSE` file if you pick one)*
+*This project is licensed under the MIT License. See the [LICENSE](LICENSE.txt) file for details.*
 
 ## Disclaimer
 
